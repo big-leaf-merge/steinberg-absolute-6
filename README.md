@@ -75,3 +75,4 @@ Yes. The installer exposes component selection so individual instruments and sou
 Steinberg, Cubase, Nuendo, HALion, and Absolute are trademarks of Steinberg Media Technologies GmbH. This page describes the Windows release of Absolute 6, and all product names remain the property of their respective owners.
 
 <!-- m:22a38b0d40 -->
+
